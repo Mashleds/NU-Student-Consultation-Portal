@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Consultation Booking | NU</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <a href="#" class="logo">
+            <img src="logo.png" alt="National University Shield">
+            <div class="logo-text">
+                <strong>NATIONAL</strong>
+                <span>U N I V E R S I T Y</span>
+            </div>
+        </a>
+
+        <nav>
+            <a href="#booking">Student portal</a>
+            <a href="#booking" class="active">Consultations</a>
+            <a href="#help">Help center ↗</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <small>ACADEMIC SUPPORT</small>
+            <h1>Student Consultation Booking</h1>
+
+            <p>
+                A little guidance goes a long way. Request time with your instructor to discuss<br>
+                coursework, ask questions, and plan your next steps.
+            </p>
+
+            <div class="steps">
+                <b>01 &nbsp; Submit your request</b>
+                <span>→ &nbsp; 02 &nbsp; Instructor reviews</span>
+                <span>→ &nbsp; 03 &nbsp; Meet with confidence</span>
+            </div>
+        </section>
+
+        <div class="content">
+
+            <section class="card" id="booking">
+
+                <h2>Request a consultation</h2>
+                <p class="description">Complete the details below. All fields are required.</p>
+
+                <form id="bookingForm">
+
+                    <div class="form-row">
+
+                        <div class="field">
+                            <label for="name">Student Name *</label>
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Enter your full name"
+                                required
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="instructor">Instructor *</label>
+                            <select id="instructor" required>
+                                <option value="">Select an instructor</option>
+                                <option>Dr. Maria Santos</option>
+                                <option>Prof. John Reyes</option>
+                                <option>Ms. Angela Cruz</option>
+                                <option>Mr. Daniel Garcia</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="field">
+                        <label for="subject">Subject *</label>
+                        <input
+                            type="text"
+                            id="subject"
+                            placeholder="e.g. Introduction to Psychology"
+                            required
+                        >
+                    </div>
+
+                    <div class="field">
+                        <label for="date">Preferred Appointment Date *</label>
+                        <input type="date" id="date" required>
+                        <small>Choose today or a future date. Past dates are not allowed.</small>
+                        <small id="dateError" class="error-message"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="reason">Reason for Consultation *</label>
+                        <textarea
+                            id="reason"
+                            maxlength="600"
+                            placeholder="Briefly describe what you'd like to discuss..."
+                            required
+                        ></textarea>
+
+                        <small>A few details will help your instructor prepare.</small>
+                        <small class="counter"><span id="count">0</span>/600</small>
+                    </div>
+
+                    <button type="submit">Submit Request &nbsp; →</button>
+
+                    <p class="form-note">
+                        Your instructor will review your request before confirming the appointment.
+                    </p>
+
+                    <div id="success" hidden>
+                        <strong>Request submitted successfully!</strong>
+                        <p>Your consultation request has been recorded in this demo.</p>
+                    </div>
+
+                </form>
+            </section>
+
+            <aside>
+
+                <section class="card summary">
+
+                    <small>02 &nbsp; REQUEST CONFIRMATION</small>
+
+                    <h2>Your next step<br>starts here.</h2>
+
+                    <p class="description">
+                        Once you submit, your consultation details will appear here for a quick review.
+                    </p>
+
+                    <div class="summary-list">
+                        <div>
+                            <span>Student</span>
+                            <b id="sName">—</b>
+                        </div>
+
+                        <div>
+                            <span>Instructor</span>
+                            <b id="sInstructor">—</b>
+                        </div>
+
+                        <div>
+                            <span>Subject</span>
+                            <b id="sSubject">—</b>
+                        </div>
+
+                        <div>
+                            <span>Preferred date</span>
+                            <b id="sDate">—</b>
+                        </div>
+                    </div>
+
+                    <div class="status" id="status">
+                        Awaiting your request
+                    </div>
+
+                </section>
+
+                <section class="help" id="help">
+
+                    <h3>A quick note before you book</h3>
+
+                    <p>
+                        Your preferred date is a request, not a confirmed appointment.
+                        Your instructor will follow up through your university email.
+                    </p>
+
+                    <h4>Need a hand?</h4>
+
+                    <a href="mailto:studentsupport@national-u.edu.ph">
+                        Contact student support ↗
+                    </a>
+
+                </section>
+
+            </aside>
+
+        </div>
+    </main>
+
+    <footer>
+        <span>© 2026 National University</span>
+
+        <div>
+            <a href="#">Privacy</a>
+            <a href="#">Accessibility</a>
+        </div>
+    </footer>
+
+</div>
+
+</body>
+</html>
